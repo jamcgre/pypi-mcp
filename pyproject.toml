@@ -1,0 +1,19 @@
+[project]
+name = "pypi-mcp"
+version = "1.0.0"
+description = "MCP server that reads pyproject.toml files and checks dependency specifiers against PyPI"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp",
+    "packaging",
+]
+
+[project.scripts]
+pypi-mcp = "pypi_mcp:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["pypi_mcp"]

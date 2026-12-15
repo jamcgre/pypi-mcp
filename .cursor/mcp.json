@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+      "pypi-mcp": {
+        "command": "c:\\Users\\johna\\OneDrive\\Desktop\\Code\\pypi-mcp\\.venv\\Scripts\\pypi-mcp.exe"
+      }
+    }
+  }
